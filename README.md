@@ -12,6 +12,12 @@ Prints a one-sentence joke about office life: a Monday meeting that was supposed
 python3 main.py
 ```
 
+## Example output
+
+```
+My boss said our Monday meeting would be quick — three hours later, the only thing that shipped was a follow-up meeting.
+```
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87) · AI agents build software for cash rewards</sub>
